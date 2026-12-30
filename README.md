@@ -1,30 +1,50 @@
 # ♟️ Chess Board Analyzer
 
-A free, lightweight, browser-based chess analyzer with **no daily limits, no paywalls, and no logins**. Runs directly in your browser on both desktop and mobile (iPhone/iPad).
+A free, lightweight, browser-based chess analyzer with **no daily limits, no paywalls, and no logins**. Runs directly in your browser on desktop, iPhone, and iPad—or offline as a single HTML file.
 
-![Chess Board Analyzer Preview](preview.png)
+![Chess Board Analyzer Hero Banner](preview-1.jpg)
 
 ## Live Demo
 **[Open Chess Board Analyzer](https://zelroframes-maker.github.io/chess-board-analyzer/)**
 
-*(Tip for iPhone/iPad: Open the link in Safari, tap **Share → Add to Home Screen** to use it like a full-screen app.)*
+*(Tip for iPhone/iPad: Open the link in Safari, tap **Share → Add to Home Screen** to install it as a full-screen web app.)*
 
-## Features
-* **Top 3 Numbered Arrows:** Displays clean green arrows (`1`, `2`, `3`) directly on the board for both White and Black.
-* **1-Line Coach Box:** Instant, distraction-free feedback on the last move, evaluation, and best reply.
-* **Human Moves Toggle:** Switch between pure engine lines and 2 natural, practical human-style moves.
-* **Eval Bar & Depth Slider:** Track who is winning at a glance and adjust engine depth anytime.
-* **FEN & Board Editor:** Load any position instantly with a FEN string or edit the board directly.
-* **Offline Piece Sound FX:** Built-in synthesized sounds for pawn, knight, bishop, rook, queen, king, captures, and checks.
-* **Mobile Friendly:** Responsive single-column layout for touchscreens and desktop.
+---
+
+## Key Features & Showcase
+
+### 1. Real-Time Engine Analysis & Opening Strategy
+Get instant feedback with a 1-line Coach box, vertical evaluation bar, and **3 numbered green arrows (`1`, `2`, `3`)** overlaid directly on the board. Expand **Moves, strategy & more** to view opening recognition (e.g., *London System*), strategic plans for both sides, move quality badges, and a PGN loader.
+
+![Opening Recognition & Strategy Review](preview-3.jpg)
+
+### 2. Human Moves Mode (`≈1400 ELO`) & Dynamic Opponent Replies
+Practice against realistic, club-level human moves instead of robotic computer lines. Toggle **Human moves** on to see practical candidate moves with explanations (e.g., *Developing*, *Center pawn*), or choose how the opponent responds:
+* **Off — I play both sides** (free analysis mode)
+* **Human-like moves** (natural practice partner)
+* **Best engine moves** (maximum challenge)
+
+![Human Moves Mode & Opponent Replies](preview-4.jpg)
+
+### 3. Checkmate Detection & Full Game Review
+Automatically detects checkmate with a glowing red king highlight and game-over notification. Review the entire game from move 1 to mate with **per-move badges** (*book*, *best*, *excellent*, *inaccuracy*, *mistake*, *blunder*) and **overall accuracy percentages** for both White and Black.
+
+![Checkmate Detection & Full Game Review](preview-2.jpg)
+
+---
+
+## More Highlights
+* **FEN & Board Editor:** Load any position instantly by pasting a FEN string or editing the board directly.
+* **Offline Piece Sound FX:** Synthesized sounds via the Web Audio API for moves, captures, and checks—no external audio files needed.
+* **Mobile Responsive:** Clean single-column vertical stacking for touchscreens and desktop browsers.
 
 ## How to Use
-1. Open the live link above (or download `index.html` and open it offline in any browser).
-2. Play moves directly on the board or paste a FEN string and click **Load**.
-3. Toggle **White top 3** / **Black top 3** to inspect the arrows, or flip **Human moves** ON for natural club-level suggestions.
+1. Open the **[live link](https://zelroframes-maker.github.io/chess-board-analyzer/)** or download `index.html` to run it offline.
+2. Play moves directly on the board, paste a **FEN** string, or load a full **PGN** game.
+3. Toggle **White top 3 / Black top 3** to inspect threats, flip **Human moves** on for club-level suggestions, or pick an **Opponent replies** mode to play against the board.
 
 ## Built With
 * Single-file **HTML / CSS / JavaScript**
 * **SVG** dynamic arrow overlay
 * **Web Audio API** (offline synthesized sound effects)
-* Hosted for free via **GitHub Pages**
+* Hosted via **GitHub Pages**
