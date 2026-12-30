@@ -2,7 +2,7 @@
 
 A free, lightweight, browser-based chess analyzer with **no daily limits, no paywalls, and no logins**. Runs directly in your browser on desktop, iPhone, and iPad—or offline as a single HTML file.
 
-![Chess Board Analyzer Hero Banner](preview-1.jpeg)
+![Chess Board Analyzer Hero Banner](images/images/preview-1.jpeg)
 
 ## Live Demo
 **[Open Chess Board Analyzer](https://zelroframes-maker.github.io/chess-board-analyzer/)**
