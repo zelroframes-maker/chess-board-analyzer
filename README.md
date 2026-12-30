@@ -2,7 +2,7 @@
 
 A free, lightweight, browser-based chess analyzer with **no daily limits, no paywalls, and no logins**. Runs directly in your browser on desktop, iPhone, and iPad—or offline as a single HTML file.
 
-![Chess Board Analyzer Hero Banner](preview-1.jpg)
+![Chess Board Analyzer Hero Banner](preview-1.jpeg)
 
 ## Live Demo
 **[Open Chess Board Analyzer](https://zelroframes-maker.github.io/chess-board-analyzer/)**
@@ -16,7 +16,7 @@ A free, lightweight, browser-based chess analyzer with **no daily limits, no pay
 ### 1. Real-Time Engine Analysis & Opening Strategy
 Get instant feedback with a 1-line Coach box, vertical evaluation bar, and **3 numbered green arrows (`1`, `2`, `3`)** overlaid directly on the board. Expand **Moves, strategy & more** to view opening recognition (e.g., *London System*), strategic plans for both sides, move quality badges, and a PGN loader.
 
-![Opening Recognition & Strategy Review](preview-3.jpg)
+![Opening Recognition & Strategy Review](preview-3.jpeg)
 
 ### 2. Human Moves Mode (`≈1400 ELO`) & Dynamic Opponent Replies
 Practice against realistic, club-level human moves instead of robotic computer lines. Toggle **Human moves** on to see practical candidate moves with explanations (e.g., *Developing*, *Center pawn*), or choose how the opponent responds:
@@ -24,12 +24,12 @@ Practice against realistic, club-level human moves instead of robotic computer l
 * **Human-like moves** (natural practice partner)
 * **Best engine moves** (maximum challenge)
 
-![Human Moves Mode & Opponent Replies](preview-4.jpg)
+![Human Moves Mode & Opponent Replies](preview-4.jpeg)
 
 ### 3. Checkmate Detection & Full Game Review
 Automatically detects checkmate with a glowing red king highlight and game-over notification. Review the entire game from move 1 to mate with **per-move badges** (*book*, *best*, *excellent*, *inaccuracy*, *mistake*, *blunder*) and **overall accuracy percentages** for both White and Black.
 
-![Checkmate Detection & Full Game Review](preview-2.jpg)
+![Checkmate Detection & Full Game Review](preview-2.jpeg)
 
 ---
 
